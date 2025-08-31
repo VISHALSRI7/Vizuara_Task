@@ -19,7 +19,7 @@ Designed to meet the Vizuara Full Stack Intern assignment requirements: beautifu
 <img width="1887" height="865" alt="Screenshot 2025-08-21 193017" src="https://github.com/user-attachments/assets/783ea49b-01c3-4f7e-8dc2-6208abf7661d" />
 
 <img width="1910" height="870" alt="Screenshot 2025-08-21 193037" src="https://github.com/user-attachments/assets/654a5d15-5cdf-4c34-8da5-c6978be1250e" />
-<img width="1906" height="851" alt="Screenshot 2025-08-21 193055" src="https://github.com/user-attachments/assets/ee24cee3-e6fe-4c88-aa0d-319b06c33d0d" />
+
 
 ## Quick Start
 
